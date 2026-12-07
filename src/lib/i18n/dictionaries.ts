@@ -2,6 +2,8 @@ import type { Locale } from "./config";
 
 export const en = {
   common: {
+    showPassword: "Show password",
+    hidePassword: "Hide password",
     signIn: "Sign in",
     signOut: "Sign out",
     soon: "Soon",
@@ -748,6 +750,8 @@ export type Dictionary = typeof en;
 
 export const si: Dictionary = {
   common: {
+    showPassword: "මුරපදය පෙන්වන්න",
+    hidePassword: "මුරපදය සඟවන්න",
     signIn: "පිවිසෙන්න",
     signOut: "ඉවත් වන්න",
     soon: "ඉක්මනින්",

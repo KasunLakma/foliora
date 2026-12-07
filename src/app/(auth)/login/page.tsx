@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useActionState } from "react";
 import { Button } from "@/components/ui/button";
 import { Field, Input } from "@/components/ui/field";
+import { PasswordInput } from "@/components/ui/password-input";
 import { useI18n } from "@/lib/i18n/provider";
 import { loginAction } from "@/modules/auth/actions";
 
@@ -24,9 +25,8 @@ export default function LoginPage() {
           <Input name="email" type="email" required autoComplete="email" placeholder={l.emailPlaceholder} />
         </Field>
         <Field label={l.password}>
-          <Input
+          <PasswordInput
             name="password"
-            type="password"
             required
             autoComplete="current-password"
             placeholder={l.passwordPlaceholder}

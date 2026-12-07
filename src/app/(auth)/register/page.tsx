@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useActionState } from "react";
 import { Button } from "@/components/ui/button";
 import { Field, Input } from "@/components/ui/field";
+import { PasswordInput } from "@/components/ui/password-input";
 import { useI18n } from "@/lib/i18n/provider";
 import { registerAction } from "@/modules/auth/actions";
 
@@ -66,9 +67,8 @@ export default function RegisterPage() {
           <Input name="email" type="email" required autoComplete="email" placeholder={r.emailPlaceholder} />
         </Field>
         <Field label={r.password} hint={r.passwordHint}>
-          <Input
+          <PasswordInput
             name="password"
-            type="password"
             required
             minLength={10}
             autoComplete="new-password"
